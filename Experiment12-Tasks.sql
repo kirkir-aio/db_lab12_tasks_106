@@ -52,3 +52,5 @@ END //
 DELIMITER ;
 CALL e12_books_cursor();
 SELECT COUNT(*) AS count_result, SUM(stock) AS sum_result FROM books;
+
+-- Modified for version check!!
